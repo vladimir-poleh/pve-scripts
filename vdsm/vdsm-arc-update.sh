@@ -8,8 +8,8 @@
 export LANG=en_US.UTF-8
 
 # Import misc functions
-source <(curl -fsSL https://raw.githubusercontent.com/And-rix/pve-scripts/main/misc/misc.sh)
-source <(curl -fsSL https://raw.githubusercontent.com/And-rix/pve-scripts/main/vdsm/vdsm-functions.sh)
+source <(curl -fsSL https://raw.githubusercontent.com/vladimir-poleh/pve-scripts/main/misc/misc.sh)
+source <(curl -fsSL https://raw.githubusercontent.com/vladimir-poleh/pve-scripts/main/vdsm/vdsm-functions.sh)
 
 if [[ $EUID -ne 0 ]]; then
   err "Please run as root on the Proxmox host."
@@ -53,8 +53,8 @@ pve_storages
 unzip_check_install
 
 # Target directories
-ISO_STORAGE_PATH="/var/lib/vz/template/iso"
-DOWNLOAD_PATH="/var/lib/vz/template/tmp"
+ISO_STORAGE_PATH="/ssd_pool/data/template/iso"
+DOWNLOAD_PATH="/ssd_pool/data/template/tmp"
 
 mkdir -p "$DOWNLOAD_PATH"
 

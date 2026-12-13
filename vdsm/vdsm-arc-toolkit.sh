@@ -8,8 +8,8 @@
 export LANG=en_US.UTF-8
 
 # Import misc functions
-source <(curl -fsSL https://raw.githubusercontent.com/And-rix/pve-scripts/main/misc/misc.sh)
-source <(curl -fsSL https://raw.githubusercontent.com/And-rix/pve-scripts/main/vdsm/vdsm-functions.sh)
+source <(curl -fsSL https://raw.githubusercontent.com/vladimir-poleh/pve-scripts/main/misc/misc.sh)
+source <(curl -fsSL https://raw.githubusercontent.com/vladimir-poleh/pve-scripts/main/vdsm/vdsm-functions.sh)
 
 if [[ $EUID -ne 0 ]]; then
   err "Please run as root on the Proxmox host."
@@ -42,15 +42,15 @@ while true; do
 
     case "$OPTION" in
         1)
-            bash -c "$(curl -fsSL https://raw.githubusercontent.com/And-rix/pve-scripts/refs/heads/main/vdsm/vdsm-arc-install.sh)"
+            bash -c "$(curl -fsSL https://raw.githubusercontent.com/vladimir-poleh/pve-scripts/refs/heads/main/vdsm/vdsm-arc-install.sh)"
             exit 0
             ;;
         2)
-            bash -c "$(curl -fsSL https://raw.githubusercontent.com/And-rix/pve-scripts/refs/heads/main/vdsm/vdsm-arc-update.sh)"
+            bash -c "$(curl -fsSL https://raw.githubusercontent.com/vladimir-poleh/pve-scripts/refs/heads/main/vdsm/vdsm-arc-update.sh)"
             exit 0
             ;;
         3)
-            bash -c "$(curl -fsSL https://raw.githubusercontent.com/And-rix/pve-scripts/refs/heads/main/vdsm/vm-disk-update.sh)"
+            bash -c "$(curl -fsSL https://raw.githubusercontent.com/vladimir-poleh/pve-scripts/refs/heads/main/vdsm/vm-disk-update.sh)"
             exit 0
             ;;
         x)
